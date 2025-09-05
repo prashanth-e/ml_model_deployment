@@ -1,0 +1,7 @@
+fastapi[standard]
+
+fastapi
+uvicorn
+scikit-learn
+pandas
+joblib
